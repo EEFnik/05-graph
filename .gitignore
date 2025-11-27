@@ -1,0 +1,38 @@
+# Rust
+target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian
+.obsidian/
+
+# Logs
+*.log
+
+# Generated files
+*.csv
+*.html
+
+# Environment
+.env
+.env.local
+
+# Testing
+coverage/
+
+# Temporary
+*.tmp
+*.temp
